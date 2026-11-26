@@ -29,6 +29,21 @@ cannot provide GLES2, use the plain `-Dscenefx=false` build described below.
 
 ## 1. Install
 
+### ZIGNOS
+
+ZIGNOS ships Tessa as the `tessa` package in its official repository. Tessa
+and ZIGNOS are both developed by Studio NØSa.
+
+```sh
+zpkg install tessa
+```
+
+Log out and select **Tessa** in SDDM, or run `tessa-session` from a TTY. ZIGNOS
+has no systemd user manager; `tessa-session` starts a private session D-Bus.
+The first build fetches `translate_c` and needs network access. See the
+[ZIGNOS installation guide](https://keychrom.github.io/docs/install-zignos/)
+for configuration, X11, and screen sharing.
+
 ### Arch Linux (recommended)
 
 Install the build dependencies:

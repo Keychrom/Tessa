@@ -24,6 +24,22 @@ Tessa は GNOME や KDE の中で起動するアプリではなく、Wayland セ
 
 ## 1. インストール
 
+### ZIGNOS
+
+ZIGNOS は Tessa を公式リポジトリの `tessa` パッケージとして提供しています。
+Tessa と ZIGNOS は、どちらも Studio NØSa が開発しています。
+
+```sh
+zpkg install tessa
+```
+
+ログアウトして SDDM で **Tessa** を選ぶか、TTY から `tessa-session` を実行します。
+ZIGNOS には systemd ユーザーマネージャーがないため、`tessa-session` が
+プライベートなセッション D-Bus を開始します。初回ビルドは `translate_c` を取得する
+ためネットワークが必要です。設定、X11、画面共有は
+[ZIGNOS インストールガイド](https://keychrom.github.io/ja/docs/install-zignos/)
+を参照してください。
+
 ### Arch Linux（推奨）
 
 ビルド依存を導入します:
